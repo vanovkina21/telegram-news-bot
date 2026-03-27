@@ -1,0 +1,5 @@
+.env
+.miniforge3
+__pycache__/
+data/
+.git

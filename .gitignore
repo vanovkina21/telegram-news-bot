@@ -1,0 +1,5 @@
+.env
+.venv/
+.miniforge3/
+__pycache__/
+data/

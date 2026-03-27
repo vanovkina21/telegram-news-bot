@@ -1,0 +1,21 @@
+services:
+  - type: worker
+    name: telegram-news-bot
+    runtime: docker
+    plan: starter
+    autoDeploy: true
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: NEWS_TIMEZONE
+        value: Europe/Moscow
+      - key: NEWS_SEND_HOUR
+        value: "9"
+      - key: NEWS_SEND_MINUTE
+        value: "0"
+      - key: NEWS_MAX_ITEMS
+        value: "6"
+      - key: NEWS_LANGUAGE
+        value: en
+      - key: NEWS_COUNTRY
+        value: US
